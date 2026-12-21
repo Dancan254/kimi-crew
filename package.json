@@ -1,0 +1,37 @@
+{
+  "name": "kimi-crew",
+  "version": "0.1.0",
+  "description": "Local-first, evidence-first engineering coordination with Kimi Code",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test --test-reporter=spec dist/test/**/*.test.js",
+    "test:watch": "tsc -p tsconfig.json --watch",
+    "demo": "npm run build && node dist/src/cli.js demo",
+    "start": "npm run build && node dist/src/cli.js serve",
+    "voice": "npm run build && node dist/src/voice-agent.js start"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/ws": "^8.18.2",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "overrides": {
+    "adm-zip": "0.6.1",
+    "glob": "15.0.8",
+    "minimatch": "11.0.18"
+  },
+  "dependencies": {
+    "@livekit/agents": "^1.12.1",
+    "@livekit/agents-plugin-openai": "^1.12.1",
+    "@livekit/agents-plugin-silero": "^1.12.1",
+    "livekit-client": "^2.26.3",
+    "livekit-server-sdk": "^2.21.0",
+    "ws": "^8.23.4"
+  }
+}

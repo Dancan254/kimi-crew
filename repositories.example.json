@@ -1,0 +1,11 @@
+[
+  {
+    "id": "url-shortener",
+    "root": "/srv/url-shortener",
+    "defaultBranch": "main",
+    "writablePaths": [
+      "src/**",
+      "pom.xml"
+    ]
+  }
+]
